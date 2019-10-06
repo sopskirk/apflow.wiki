@@ -4,37 +4,37 @@ Przed pierwszym użyciem Apflow.
 Struktura katalogu aplikacji:
 
     app
-    ├── __autoload              # Autoload class
-    ├── __bootstap              # Component support (Simpler\Bootstrap class, Function: using(), import(), report())
+    ├── __autoload              # Autloader wszystkich komponentów
+    ├── __bootstap              # apflow\Bootstrap
     ├── __components            
-    │   └── facades             # Simpler\Components\Facades\File
-    │   └── http                # Simpler\Components\Http\Cookie|CookieStorage|Session
-    │   └── randval             # Simpler\Components\Randval\Randval
-    │   └── reports             # Simpler\Components\Reports\Reportable|CustomReportMessage
-    │   └── safety              # Simpler\Components\Safety\Valid|XSSClean
-    │   └── user                # Simpler\Components\User\User
+    |   └── api                 # apflow\Components\API
+    |   └── extensions          # apflow\Components\Extensions
+    │   └── facades             # apflow\Components\Facades
+    │   └── http                # apflow\Components\Http
+    │   └── mailer              # apflow\Components\Mailer
+    │   └── requests            # apflow\Components\Requests
+    │   └── security            # apflow\Components\Security
     │
-    ├── __config                # Class configuration files
-    ├── __extensions            # Your own functions and class
-    ├── __log                   # Log file of the Simpler\Components\Reports\Reportable class
-    ├── __storage               # Cookies saved in the storage
-    │   └── visitors            # Data of saved cookies
+    ├── __composer              # Komponenty ładowane przez Composer PHP
+    ├── __config                # Pliki konfiguracyjne
+    ├── __errors                # Szablony błędów HTTP
+    ├── __funcs                 # Statyczne funkcje
+    ├── __log                   # Raport o błędach
+    ├── __storage               
+    │   └── cookie              # Przechowuje dane CookieStorage
+    ├── __templates             
+    │   └── PHPMailer           # Szablony mejlowe
+    │   └── Slack               # Szablony Webhook dla Slacka
+    ├── __tools                 # Zbiór dodatkowych klas
 
 Struktura katalogu projektu:
 
     project
-    ├── __autoload              # Autoload class
-    ├── __bootstap              # Component support (Simpler\Bootstrap class, Function: using(), import(), report())
-    ├── __components            
-    │   └── facades             # Simpler\Components\Facades\File
-    │   └── http                # Simpler\Components\Http\Cookie|CookieStorage|Session
-    │   └── randval             # Simpler\Components\Randval\Randval
-    │   └── reports             # Simpler\Components\Reports\Reportable|CustomReportMessage
-    │   └── safety              # Simpler\Components\Safety\Valid|XSSClean
-    │   └── user                # Simpler\Components\User\User
-    │
-    ├── __config                # Class configuration files
-    ├── __extensions            # Your own functions and class
-    ├── __log                   # Log file of the Simpler\Components\Reports\Reportable class
-    ├── __storage               # Cookies saved in the storage
-    │   └── visitors            # Data of saved cookies
+    ├── ajax        # Obsługa AJAX-a + TOKENY - ODBIÓR
+    ├── assets      # Wszystkie zasoby projektu (CSS/JS/IMG/PLUGINY)
+    ├── languages   # Tłumaczenia treści
+    ├── theme            
+    │   └── MVC           
+    │         └── ajax    # Obsługa AJAX-a - WYSŁANIE
+    │         └── models  # Modele MVC
+    │         └── views   # Widoki MVC
