@@ -1,7 +1,7 @@
 Przed pierwszym użyciem Apflow.
 
 # Struktura katalogów
-The structure of Simpler catalogs.
+Struktura katalogu aplikacji:
 
     app
     ├── __autoload              # Autoload class
@@ -19,6 +19,8 @@ The structure of Simpler catalogs.
     ├── __log                   # Log file of the Simpler\Components\Reports\Reportable class
     ├── __storage               # Cookies saved in the storage
     │   └── visitors            # Data of saved cookies
+
+Struktura katalogu projektu:
 
     project
     ├── __autoload              # Autoload class
